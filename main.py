@@ -1,4 +1,4 @@
-"""A wallet reviews its owner, one star at a time."""
+"""A worn-out wallet reviews its owner, one star at a time."""
 
 import os
 
@@ -9,7 +9,7 @@ REVIEW = (
 )
 
 
-def write_entry() -> None:
+def write_review() -> None:
     assert 1 <= len(REVIEW) <= 199, len(REVIEW)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
@@ -17,4 +17,4 @@ def write_entry() -> None:
 
 
 if __name__ == "__main__":
-    write_entry()
+    write_review()
